@@ -1,0 +1,1 @@
+print("ASTRA BOT ИШТЕДИ")

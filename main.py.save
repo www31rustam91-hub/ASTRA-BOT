@@ -1,0 +1,20 @@
+import time import random 
+print("================================") 
+print(" ASTRA BOT AUTO") 
+print("================================") 
+print("Режим: DEMO TEST") print("Стратегия: 
+RSI + EMA") 
+print("--------------------------------") 
+while True:
+    price = round(random.uniform(1.0500, 
+    1.1500), 5) rsi = random.randint(10, 90) 
+    ema_fast = random.uniform(1.05, 1.15) 
+    ema_slow = random.uniform(1.05, 1.15) 
+    print("\nБаасы:", price) print("RSI:", 
+    rsi) if rsi < 30 and ema_fast > ema_slow:
+        print("СИГНАЛ: CALL") elif rsi > 70 
+    and ema_fast < ema_slow:
+        print("СИГНАЛ: PUT") else: 
+        print("СИГНАЛ: WAIT")
+    print("DEMO TEST - Чыныгы соода эмес") 
+    time.sleep(5)
